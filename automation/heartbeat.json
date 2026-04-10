@@ -1,0 +1,28 @@
+{
+  "service_name": "machine-learning-models",
+  "status": "healthy",
+  "timestamp": "2024-10-27T10:30:00Z",
+  "version": "1.2.3",
+  "environment": "production",
+  "dependencies": {
+    "database": {
+      "status": "operational",
+      "latency_ms": 15
+    },
+    "model_registry": {
+      "status": "available",
+      "last_sync": "2024-10-27T10:29:55Z"
+    }
+  },
+  "metrics": {
+    "cpu_usage": 0.25,
+    "memory_usage": 0.70,
+    "requests_per_second": 120,
+    "error_rate": 0.001
+  },
+  "build_info": {
+    "commit_hash": "a1b2c3d4e5f6",
+    "build_date": "2024-10-26T20:00:00Z"
+  },
+  "alerts": []
+}
